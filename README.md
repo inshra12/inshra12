@@ -4,7 +4,7 @@
 
 ## About Me
 
-I am an MS Software Engineering graduate/researcher working on deep learning and computational biology.
+I am an MS Software Engineering graduate/researcher working on deep learning.
 
 My previous research focused on automated protein function prediction using:
 
