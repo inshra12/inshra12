@@ -35,6 +35,7 @@ I am an AI researcher based in Islamabad, Pakistan (MS in Software Engineering, 
 ---
 
 ### Connect
+- **Website:** [inshra12.github.io](https://inshra12.github.io/)
 - **Email:** inshraliaquat@gmail.com
 - **LinkedIn:** [linkedin.com/in/inshra12](https://www.linkedin.com/in/inshra12/)
 - **GitHub:** [github.com/inshra12](https://github.com/inshra12)
